@@ -52,4 +52,4 @@ Dans Payhip : cocher « Product is an ebook » (taux de TVA réduit) et régler 
 - [ ] Page Facebook, si elle doit apparaître.
 - [ ] Événements : dupliquer le bloc modèle en commentaire dans `evenements.html`.
 - [ ] Couverture définitive du tome 2.
-- [ ] Remplacer `PAYHIP_T1` et `PAYHIP_T15` par les vrais codes produits Payhip (après sortie de KDP Select si les ebooks y sont inscrits).
+- [ ] Remplacer `PAYHIP_T1` par le vrai code produit Payhip du tome 1 (après sortie de KDP Select si les ebooks y sont inscrits).
