@@ -36,6 +36,12 @@ Le formulaire est branché sur Brevo (liste « Lecteurs », double opt-in). Apr�
 
 Dans chaque page, le formulaire envoie vers l'adresse `sibforms.com` du formulaire Brevo. Garder le champ `name="EMAIL"` et le champ caché anti-robots `email_address_check`.
 
+## Vente des ePub (Payhip)
+
+Les pages des tomes 1 et 1.5 ont une ligne « ePub » qui renvoie vers la fiche produit Payhip (`https://payhip.com/b/CODE`).
+Le prix de l'ePub doit être identique au prix Kindle (prix unique du livre numérique).
+Dans Payhip : cocher « Product is an ebook » (taux de TVA réduit) et régler la TVA « incluse dans le prix ».
+
 ## Reste à compléter
 
 - [x] Mentions légales : adresse et SIRET.
@@ -46,3 +52,4 @@ Dans chaque page, le formulaire envoie vers l'adresse `sibforms.com` du formulai
 - [ ] Page Facebook, si elle doit apparaître.
 - [ ] Événements : dupliquer le bloc modèle en commentaire dans `evenements.html`.
 - [ ] Couverture définitive du tome 2.
+- [ ] Remplacer `PAYHIP_T1` et `PAYHIP_T15` par les vrais codes produits Payhip (après sortie de KDP Select si les ebooks y sont inscrits).
